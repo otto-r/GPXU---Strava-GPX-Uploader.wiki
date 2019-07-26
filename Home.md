@@ -36,3 +36,7 @@ In the next step you'll need your `client id`, `client secret` and the `code` yo
 
 
 https://www.strava.com/oauth/token?client_id=[YOU_CLIENT_ID]&client_secret=[YOUR_CLIENT_SECRET]&code=[YOUR_CODE]&grant_type=authorization_code
+
+In the response you'll find the ` "access_token": "[YOUR_ACCESS_TOKEN]"`
+
+Copy the `[YOUR_ACCESS_TOKEN]` into the `config.json` put your acces token in the `YOUR_ACESS_TOKEN_GOES_HERE` part of `"accessToken": "YOUR_ACESS_TOKEN_GOES_HERE",`
