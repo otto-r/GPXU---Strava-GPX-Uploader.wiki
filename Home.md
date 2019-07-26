@@ -1,5 +1,7 @@
 ## Welcome to the GPXU - Strava-GPX-Uploader wiki!
 
+Source of steps: https://stackoverflow.com/questions/52880434/problem-with-access-token-in-strava-api-v3-get-all-athlete-activities 
+
 To run this app you need an access token with write scope. Which you then put in your `config.json` file.
 
 There are three basic steps to get this.
